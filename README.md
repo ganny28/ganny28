@@ -1,40 +1,48 @@
-# Hi, I'm Ganesh Kumbhar 👋
+# Ganesh Kumbhar
 
-**MCA – Data Science | Aspiring Data Analyst | Business Intelligence & Data Visualization**
+**Aspiring Data Analyst | MCA (Data Science) | Power BI, Tableau & Excel**
 
-I am pursuing a Master of Computer Applications specializing in Data Science. I enjoy exploring data, building meaningful dashboards, and turning information into clear, actionable insights.
+I am pursuing my MCA in Data Science at Suryadatta Institute of Management and Mass Communication (SIMMC), Pune, 2025–2027. My focus is on turning data into reliable business insights through data cleaning, analysis, KPI design and interactive dashboards.
 
-## 🎓 Education
+## Flagship project: IPO Insight India
 
-**Master of Computer Applications (MCA) – Data Science**  
-Suryadatta Institute of Management and Mass Communication (SIMMC), Pune  
-2025–2027 · Pursuing
+**An AI-assisted research and analytics platform for Indian IPOs.**
 
-## 🛠️ Skills & tools
+[Live dashboard](https://ipoinsight.hexname.com/) | [Source repository](https://github.com/ganny28/ipo-insight-india) | [Project launch](https://lnkd.in/p/dAe4z5Ph)
 
-| Data Analytics | Business Intelligence | Data Visualization |
+- Tracks upcoming, open and closed IPOs with source-linked issue details.
+- Analyzes subscription patterns, financial screening criteria and listing-day performance.
+- Supports side-by-side IPO comparisons and a transparent five-condition financial screen.
+- Uses scheduled research snapshots, source validation and data-health checks to maintain information quality.
+- Displays missing observations instead of treating them as zero.
+
+A personal portfolio project for educational research, not an investment recommendation or a real-time exchange feed.
+
+## Supporting analytics projects
+
+| Project | Tool | Portfolio link |
 | --- | --- | --- |
-| Microsoft Excel | Microsoft Power BI | Tableau |
-| Data exploration | Dashboard development | Visual storytelling |
+| Hotel Booking Analysis | Excel | [Interactive dashboard](https://github.com/ganny28/data-analytics-portfolio/blob/main/Hotel-Booking-Performance-Dashboard.xlsx) |
+| D-Mart Retail Sales Analysis | Power BI | [Native PBIX report](https://github.com/ganny28/data-analytics-portfolio/blob/main/DMart-Sales-Analysis.pbix) |
+| Inventory Reorder Analysis | Excel | [Workbook](https://github.com/ganny28/data-analytics-portfolio/blob/main/Excel-Inventory-Reorder.xlsx) |
+| Retail Profitability | Power BI | [Practice starter project](https://github.com/ganny28/data-analytics-portfolio/blob/main/PowerBI-Retail-Sales.zip) |
+| Delivery Reliability | Tableau | [Practice starter project](https://github.com/ganny28/data-analytics-portfolio/blob/main/Tableau-Delivery-Reliability.zip) |
 
-## 📊 Featured project
+[Explore my complete BI portfolio](https://github.com/ganny28/data-analytics-portfolio)
 
-### [IPO Insight India](https://github.com/ganny28/ipo-insight-india)
+Healthcare Analytics and Employee Analytics are practice projects currently under review before publication.
 
-An AI-assisted research dashboard for Indian IPOs, covering financial screening, subscription analysis, listing performance, and automated source snapshots.
+## Skills & tools
 
-[Explore the repository →](https://github.com/ganny28/ipo-insight-india)
+| Area | Skills |
+| --- | --- |
+| Data analysis | Data cleaning, exploratory analysis, KPI calculation, data validation |
+| Business intelligence | Microsoft Power BI, Tableau, Microsoft Excel |
+| Reporting | Interactive dashboards, visual storytelling, business metrics |
+| Project focus | Financial analytics, retail, hospitality and operational reporting |
 
-## 🌱 Current focus
+## Connect
 
-- Building practical data analytics and visualization projects
-- Developing business intelligence and analytical skills
-- Applying data science concepts to real-world datasets
+Open to entry-level Data Analyst and Business Intelligence opportunities.
 
-## 🤝 Connect with me
-
-[LinkedIn](https://www.linkedin.com/in/ganesh-kumbhar-193989228/) · [GitHub repositories](https://github.com/ganny28?tab=repositories)
-
----
-
-*Learning continuously. Building with data.*
+[LinkedIn](https://www.linkedin.com/in/ganesh-kumbhar-193989228/) | [IPO Insight India](https://ipoinsight.hexname.com/) | [GitHub repositories](https://github.com/ganny28?tab=repositories)
