@@ -22,15 +22,17 @@ A personal portfolio project for educational research, not an investment recomme
 
 | Project | Tool | Portfolio link |
 | --- | --- | --- |
+| Healthcare Operations | Excel / HTML / Power BI starter | [Dashboard](https://github.com/ganny28/data-analytics-portfolio/blob/main/Healthcare-Operations-Dashboard.xlsx) · [Power BI guide](https://github.com/ganny28/data-analytics-portfolio/blob/main/Healthcare-PowerBI-Guide.md) |
 | Hotel Booking Analysis | Excel | [Interactive dashboard](https://github.com/ganny28/data-analytics-portfolio/blob/main/Hotel-Booking-Performance-Dashboard.xlsx) |
 | D-Mart Retail Sales Analysis | Power BI | [Native PBIX report](https://github.com/ganny28/data-analytics-portfolio/blob/main/DMart-Sales-Analysis.pbix) |
+| Employee Workforce Analytics | Excel / HTML | [Interactive workbook](https://github.com/ganny28/data-analytics-portfolio/blob/main/Employee-Workforce-Dashboard.xlsx) |
 | Inventory Reorder Analysis | Excel | [Workbook](https://github.com/ganny28/data-analytics-portfolio/blob/main/Excel-Inventory-Reorder.xlsx) |
 | Retail Profitability | Power BI | [Practice starter project](https://github.com/ganny28/data-analytics-portfolio/blob/main/PowerBI-Retail-Sales.zip) |
 | Delivery Reliability | Tableau | [Practice starter project](https://github.com/ganny28/data-analytics-portfolio/blob/main/Tableau-Delivery-Reliability.zip) |
 
-[Explore my complete BI portfolio](https://github.com/ganny28/data-analytics-portfolio)
+[Explore my complete BI portfolio and dashboard previews](https://github.com/ganny28/data-analytics-portfolio)
 
-Healthcare Analytics and Employee Analytics are practice projects currently under review before publication.
+Healthcare and workforce dashboards use aggregated data, with no individual-level records or identifiers published.
 
 ## Skills & tools
 
@@ -39,7 +41,7 @@ Healthcare Analytics and Employee Analytics are practice projects currently unde
 | Data analysis | Data cleaning, exploratory analysis, KPI calculation, data validation |
 | Business intelligence | Microsoft Power BI, Tableau, Microsoft Excel |
 | Reporting | Interactive dashboards, visual storytelling, business metrics |
-| Project focus | Financial analytics, retail, hospitality and operational reporting |
+| Project focus | Financial analytics, healthcare, retail, hospitality and workforce reporting |
 
 ## Connect
 
