@@ -10,6 +10,10 @@ I am pursuing my MCA in Data Science at Suryadatta Institute of Management and M
 
 [Live dashboard](https://ipoinsight.hexname.com/) | [Source repository](https://github.com/ganny28/ipo-insight-india) | [Project launch](https://lnkd.in/p/dAe4z5Ph)
 
+[![IPO Insight India — actual deployed dashboard preview](https://github.com/ganny28/ipo-insight-india/blob/main/ipo-dashboard-preview-2026-12-25.jpg?raw=true)](https://ipoinsight.hexname.com/)
+
+*Actual dashboard captured 25 December 2026. Click to explore the live project; displayed data is a scheduled research snapshot.*
+
 - Tracks upcoming, open and closed IPOs with source-linked issue details.
 - Analyzes subscription patterns, financial screening criteria and listing-day performance.
 - Supports side-by-side IPO comparisons and a transparent five-condition financial screen.
